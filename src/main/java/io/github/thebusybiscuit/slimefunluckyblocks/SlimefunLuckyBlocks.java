@@ -101,6 +101,7 @@ public class SlimefunLuckyBlocks extends JavaPlugin implements SlimefunAddon {
 
     @Override
     public void onEnable() {
+        getLogger().info("✦ 🍀 Loading SlimefunLuckyBlocks... ✦ | Original by TheBusyBiscuit; contributions by iiLuckyDev | Maintained by wickidcow");
         cfg = new Config(this);
         java.util.Objects.requireNonNull(getCommand("luckyrestore")).setExecutor(new LuckyItemRestoreCommand());
         PluginCommand giveCommand = java.util.Objects.requireNonNull(getCommand("luckygive"));
